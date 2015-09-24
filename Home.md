@@ -1,1 +1,1 @@
-Welcome to the IRC wiki!
+服务器 和 UI客户端 教程
